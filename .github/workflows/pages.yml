@@ -1,0 +1,26 @@
+# Publica frontend/ en GitHub Pages (gratis). Requiere en Settings → Secrets and variables → Actions → Variables:
+#   SUPABASE_URL y SUPABASE_ANON_KEY (datos públicos). Settings → Pages → Source: GitHub Actions.
+name: Deploy frontend a GitHub Pages
+on:
+  workflow_dispatch:   # hoy la web se publica desde la rama gh-pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar config.js
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+        run: sh scripts/write-config.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: frontend }
+      - id: d
+        uses: actions/deploy-pages@v4

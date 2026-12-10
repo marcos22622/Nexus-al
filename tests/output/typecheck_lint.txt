@@ -1,0 +1,9 @@
+Check supabase/functions/daily-report/index.ts
+Check supabase/functions/engine-tick/index.ts
+Check supabase/functions/integrations-status/index.ts
+Check supabase/functions/nexus-chat/index.ts
+Check supabase/functions/reset-capital/index.ts
+Check tests/engine_live_test.ts
+Check tests/memory_store.ts
+Check tests/risk_rules_test.ts
+Checked 20 files

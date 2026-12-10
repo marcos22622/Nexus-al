@@ -1,0 +1,19 @@
+# Configuración mínima para la Supabase CLI (supabase link / functions deploy).
+project_id = "nexus-ai"
+
+# engine-tick y daily-report los llama pg_cron con x-cron-secret (no con JWT de usuario).
+# Las funciones de usuario validan el JWT por su cuenta con requireUser().
+[functions.engine-tick]
+verify_jwt = false
+
+[functions.daily-report]
+verify_jwt = false
+
+[functions.nexus-chat]
+verify_jwt = true
+
+[functions.reset-capital]
+verify_jwt = true
+
+[functions.integrations-status]
+verify_jwt = true

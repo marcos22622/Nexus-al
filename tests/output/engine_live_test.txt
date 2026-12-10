@@ -1,0 +1,81 @@
+== Escaneo de mercado en vivo ==
+Tokens escaneados: 30
+- COMIC      12kiqhN9… dex=raydium   precio=1.064e-8 liq=161 vol1h=86 ch5m=45.78 | SCOUT 47 x | SNIPER -
+- MEMOJI     A37wZx8z… dex=pumpswap  precio=0.000002314 liq=2192 vol1h=33161 ch5m=-27 | SCOUT 55 x | SNIPER -
+- coc        CgZmqDZo… dex=pumpswap  precio=0.00002058 liq=8984 vol1h=71625 ch5m=-10.15 | SCOUT 55 OK | SNIPER 20 x
+- PumpScribe 5CBZxgwG… dex=pumpfun   precio=0.000003727 liq=undefined vol1h=24632 ch5m=-2.07 | SCOUT 15 x | SNIPER -
+- Qubit      5rV9rWUt… dex=pumpswap  precio=0.00000122 liq=1349 vol1h=193848 ch5m=-0.04 | SCOUT 55 x | SNIPER -
+- QOGE       2E1PumS7… dex=pumpswap  precio=0.0000162 liq=9768 vol1h=345021 ch5m=-52.16 | SCOUT 55 OK | SNIPER 20 x
+- NEBULA     66fD7QVh… dex=pumpswap  precio=0.00003033 liq=12729 vol1h=125940 ch5m=-30.47 | SCOUT 58 OK | SNIPER 45 x
+- Vaults     FHxjGSTg… dex=meteoradbc precio=0.000008504 liq=undefined vol1h=8864 ch5m=1.1 | SCOUT 15 x | SNIPER -
+- PEQE       3dvqCcwr… dex=pumpswap  precio=0.00000125 liq=1347 vol1h=15155 ch5m=null | SCOUT 55 x | SNIPER -
+- btcfarm    3DRuzsdC… dex=pumpfun   precio=0.000003413 liq=undefined vol1h=82 ch5m=-0.17 | SCOUT 15 x | SNIPER -
+- QINU       xG664DgU… dex=pumpswap  precio=0.00004397 liq=17277 vol1h=88194 ch5m=19.46 | SCOUT 61 OK | SNIPER 53 x
+- BEANCAT    3gVoT2jM… dex=pumpswap  precio=0.0002334 liq=31107 vol1h=179 ch5m=null | SCOUT 27 x | SNIPER -
+- QATE       CP1nCCSv… dex=pumpfun   precio=0.000009918 liq=undefined vol1h=3568 ch5m=0.11 | SCOUT 15 x | SNIPER -
+- QOGE       D51jtmhh… dex=pumpswap  precio=0.000005355 liq=5044 vol1h=91089 ch5m=-2.78 | SCOUT 55 x | SNIPER -
+- QOBO       A4gJvPJL… dex=pumpfun   precio=null liq=undefined vol1h=undefined ch5m=null | SCOUT 15 x | SNIPER -
+- Goat       A8e3iuWS… dex=pumpswap  precio=0.00001294 liq=6596 vol1h=5060 ch5m=0.87 | SCOUT 55 x | SNIPER -
+- Clavmas    E21TdmME… dex=pumpswap  precio=0.000002369 liq=2255 vol1h=1164 ch5m=11.12 | SCOUT 46 x | SNIPER -
+- MrComputer 31HLyzxd… dex=pumpfun   precio=0.000001774 liq=undefined vol1h=1257 ch5m=-0.1 | SCOUT 15 x | SNIPER -
+- POPDOG     EwbXGQzH… dex=pumpfun   precio=0.000001787 liq=undefined vol1h=78 ch5m=null | SCOUT 15 x | SNIPER -
+- QDOGE      9z1qe6Jn… dex=pumpswap  precio=0.00002684 liq=11360 vol1h=7647 ch5m=22.01 | SCOUT 56 OK | SNIPER 18 x
+- BALLHOG    BVmAvYWL… dex=pumpfun   precio=0.00001279 liq=undefined vol1h=273 ch5m=null | SCOUT 15 x | SNIPER -
+- HODL       AbxW5Sjt… dex=pumpfun   precio=0.000002053 liq=undefined vol1h=36 ch5m=-0.41 | SCOUT 15 x | SNIPER -
+- CA         6icJeJwP… dex=meteoradbc precio=null liq=undefined vol1h=undefined ch5m=null | SCOUT 20 x | SNIPER -
+- HPAY       ASQAXq3M… dex=pumpswap  precio=0.00004662 liq=13107 vol1h=1066 ch5m=-2.3 | SCOUT 28 x | SNIPER -
+- GROKAMI    AUpmNmDV… dex=pumpswap  precio=0.00007858 liq=19891 vol1h=1863 ch5m=2.51 | SCOUT 33 x | SNIPER -
+- SPRTN      3imyW46Z… dex=pumpswap  precio=0.0002375 liq=31394 vol1h=669 ch5m=-1.22 | SCOUT 33 x | SNIPER -
+- QEPE       A5uLjxNR… dex=pumpswap  precio=0.0006281 liq=91518 vol1h=210879 ch5m=3.8 | SCOUT 83 OK | SNIPER 75 OK | RugCheck ok=true mint=null freeze=null LP=100 top10=17.3%
+- HOLD       qrzxt6CX… dex=pumpswap  precio=0.002063 liq=291580 vol1h=313532 ch5m=2.04 | SCOUT 95 OK | SNIPER 85 OK | RugCheck ok=true mint=null freeze=null LP=34.265741864911334 top10=16.3%
+- DOG        Dogo3G6e… dex=pumpswap  precio=0.000004338 liq=3453 vol1h=304 ch5m=-1.61 | SCOUT 25 x | SNIPER -
+- ZOGE       61ZExsqw… dex=raydium   precio=0.0009365 liq=64483 vol1h=5911 ch5m=0.04 | SCOUT 45 OK | SNIPER 40 x
+Salud: [{"name":"dexscreener","ok":true,"latency_ms":104,"error":null,"details":{"found":39}},{"name":"dexscreener","ok":true,"latency_ms":17,"error":null,"details":{"pairs":30}},{"name":"rugcheck","ok":true,"latency_ms":183,"error":null}]
+
+== Decisiones RISK sobre candidatos reales (usuario laxo) ==
+QEPE: combinado=80 -> APROBADO posición US$5.04
+   SECURITY: OK (99/55 mín.): mint y freeze revocadas; LP bloqueada/quemada 100%; top10 holders 17.3%.
+   WHALE: [aproximación] QEPE: compras 60% de 3946 txns 1h, trade promedio US$53.44, flujo neto estimado de entrada US$41.3k, aceleración de volumen x0.57.
+HOLD: combinado=63 -> RECHAZADO: SECURITY no aprobó
+   SECURITY: BLOQUEO: LP bloqueada solo 34%.
+   WHALE: [aproximación] HOLD: compras 65% de 11390 txns 1h, trade promedio US$27.53, flujo neto estimado de entrada US$95.2k, aceleración de volumen x0.23.
+
+== Tick completo (2 usuarios) ==
+{
+ "tick_id": "4da325d2-9404-40f0-9544-eeb34e859d24",
+ "users": 2,
+ "tokens_scanned": 30,
+ "scout_passed": 8,
+ "security_checked": 2,
+ "opened": 2,
+ "closed": 0,
+ "events": 22,
+ "health": [
+  "dexscreener:ok",
+  "dexscreener:ok"
+ ],
+ "notes": []
+}
+user-default: cash=44.9400 posiciones=1 QEPE US$5.06 qty=7979.32 entrada=0.0006281 efectiva=0.00063005 fees=0.0326 slip=0.0156
+user-laxo: cash=44.9400 posiciones=1 QEPE US$5.06 qty=7979.32 entrada=0.0006281 efectiva=0.00063005 fees=0.0326 slip=0.0156
+
+Últimos eventos de agentes:
+[user-default] SNIPER pass HOLD: HOLD: señal de entrada — momentum 5m sano +2.0%, 1h extendido +121.0%, compras 62% en 5m, 426 txns 5m.
+[user-default] RISK reject HOLD: Bloqueado: SECURITY no aprobó; score combinado 63 < umbral 65.
+[user-default] NEXUS reject HOLD: Rechazo HOLD (score 63): SECURITY no aprobó.
+[user-laxo] SCOUT info : Escaneé 30 tokens Solana recientes en DexScreener; 8 pasan filtros (liq ≥ US$8.0k, vol 1h ≥ US$3.0k, edad 15 min–720 h).
+[user-laxo] SECURITY pass QEPE: OK (99/55 mín.): mint y freeze revocadas; LP bloqueada/quemada 100%; top10 holders 17.3%.
+[user-laxo] WHALE pass QEPE: [aproximación] QEPE: compras 60% de 3946 txns 1h, trade promedio US$53.44, flujo neto estimado de entrada US$41.3k, aceleración de volumen x0.57.
+[user-laxo] SNIPER pass QEPE: QEPE: señal de entrada — momentum 5m sano +3.8%, 1h fuera de rango -6.4%, compras 64% en 5m, 303 txns 5m.
+[user-laxo] RISK approve QEPE: Aprobado: arriesgo US$0.50 (1% de US$50.00), posición US$5.04, impacto 0.011%, costos ida+vuelta 1.92%.
+[user-laxo] NEXUS approve QEPE: Compré QEPE por US$5.04 a 0.0006301 (score combinado 80). SCOUT: QEPE: liquidez US$91.5k, vol 1h US$210.9k (rotación 230%), edad 427 min, con boost pago en DexScreener. SECURITY: OK (99/55 mín.): mint y freeze revocadas;
+[user-laxo] SECURITY fail HOLD: BLOQUEO: LP bloqueada solo 34%.
+[user-laxo] WHALE pass HOLD: [aproximación] HOLD: compras 65% de 11390 txns 1h, trade promedio US$27.53, flujo neto estimado de entrada US$95.2k, aceleración de volumen x0.23.
+[user-laxo] SNIPER pass HOLD: HOLD: señal de entrada — momentum 5m sano +2.0%, 1h extendido +121.0%, compras 62% en 5m, 426 txns 5m.
+[user-laxo] RISK reject HOLD: Bloqueado: SECURITY no aprobó.
+[user-laxo] NEXUS reject HOLD: Rechazo HOLD (score 63): SECURITY no aprobó.
+
+== Segundo tick 60 s después (EXIT con precios reales de las posiciones abiertas) ==
+abiertas=3 cerradas=0
+EXIT hold QEPE: QEPE -2.7% (máx 0.0%), 1/240 min
+EXIT hold QEPE: QEPE -2.7% (máx 0.0%), 1/240 min

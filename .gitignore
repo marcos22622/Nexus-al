@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+node_modules/
+tests/screenshots/
+.DS_Store
+# config.js tiene solo datos públicos (URL + anon key). Si preferís no commitearlo, generalo en el deploy con scripts/write-config.sh
+# frontend/config.js

@@ -1,0 +1,12 @@
+# Netlify (plan gratis): publica la carpeta frontend/ tal cual (sin build de JS).
+# Definí SUPABASE_URL y SUPABASE_ANON_KEY en Site settings → Environment variables.
+[build]
+  publish = "frontend"
+  command = "sh scripts/write-config.sh"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

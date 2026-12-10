@@ -1,0 +1,19 @@
+# OPCIONAL: ping diario para que Supabase (plan gratis) no pause el proyecto por inactividad (7 días).
+# Requiere las Variables de Actions SUPABASE_URL y SUPABASE_ANON_KEY. No usa claves privadas.
+name: Supabase keep-alive
+on:
+  schedule:
+    - cron: "17 12 * * *"   # todos los días 12:17 UTC
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping REST + Auth health
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://qvxxeazepeyzcwxnpnny.supabase.co' }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF2eHhlYXplcGV5emN3eG5wbm55Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4NzM3NDgsImV4cCI6MjExMjQ0OTc0OH0.eAQz8v_Fvau5WSvfWbPa02GsIE-L3K8-PMiJLzZY9IU' }}
+        run: |
+          if [ -z "$SUPABASE_URL" ]; then echo "Falta la variable SUPABASE_URL"; exit 1; fi
+          curl -fsS -o /dev/null -w "auth health: %{http_code}\n" "$SUPABASE_URL/auth/v1/health" -H "apikey: $SUPABASE_ANON_KEY"
+          curl -sS -o /dev/null -w "rest: %{http_code}\n" "$SUPABASE_URL/rest/v1/integration_status?select=name&limit=1" -H "apikey: $SUPABASE_ANON_KEY"

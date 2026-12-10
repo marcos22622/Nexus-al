@@ -1,0 +1,17 @@
+Check tests/risk_rules_test.ts
+running 12 tests from ./tests/risk_rules_test.ts
+aprueba un candidato sano y dimensiona por stop (1% de 50 = US$0.50 de riesgo) ... ok (1ms)
+bloquea sin datos de RugCheck ... ok (463µs)
+bloquea mint authority activa ... ok (270µs)
+bloquea sin precio (nunca inventa) ... ok (167µs)
+bloquea con 3 posiciones abiertas ... ok (199µs)
+bloquea por pérdida diaria ... ok (166µs)
+bloquea cuando el impacto es alto (pool chico) ... ok (139µs)
+bloquea si las fees fijas se comen el riesgo ... ok (167µs)
+pausado no abre posiciones ... ok (159µs)
+simulación: comprar y vender al mismo precio pierde fees+slippage ... ok (315µs)
+sizing respeta cash (sin apalancamiento) ... ok (1ms)
+EXIT: stop loss, take profit, trailing, time stop, sin datos ... ok (464µs)
+
+ok | 12 passed | 0 failed (19ms)
+

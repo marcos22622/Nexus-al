@@ -1,0 +1,29 @@
+aplicada 20261210000001_schema.sql
+aplicada 20261210000002_rls.sql
+ok - migraciones idempotentes (aplicadas dos veces)
+ok - alta de usuario crea portafolio con US$50
+ok - settings por defecto: 1% riesgo, 3% pérdida diaria, 3 posiciones, detenido
+ok - engine_open_position inserta posición
+ok - engine_open_position descuenta cash (44.98)
+ok - sin apalancamiento: cash negativo rechazado por CHECK
+ok - engine_close_position: cash 50.28 y PnL realizado 0.28
+ok - trade registrado
+ok - cierre doble ignorado (idempotente)
+ok - snapshot cada 10 min como máximo
+ok - engine_begin_run evita corridas superpuestas
+ok - presupuesto diario de IA corta en el límite (3/5)
+ok - RLS: A solo ve sus eventos
+ok - RLS: A solo ve su portafolio
+ok - RLS: A no puede cambiar settings de B
+ok - A puede iniciar su sistema
+ok - el usuario NO puede tocar su cash (sin permiso de UPDATE)
+ok - el usuario NO puede insertar trades falsos
+ok - CHECK: riesgo por trade > 5% rechazado
+ok - caché de seguridad no visible para usuarios
+ok - usuario no puede llamar RPCs del motor
+ok - propuesta válida aprobada por el usuario
+ok - propuesta fuera de rango rechazada por CHECK
+ok - propuesta de parámetro no permitido bloqueada
+ok - settings actualizados tras aprobar (65→70)
+
+TODOS LOS CHEQUEOS SQL PASARON
